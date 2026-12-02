@@ -1,61 +1,69 @@
 symbol,date,avg_volume,last_volume,prev_volume,avg_volume_10d,rvol,open,close,pct_change,day_range_pct,range_vs_avg,buy_vol_pct,flow,vol_zscore,dollar_vol,direction,notes,earnings_date,near_spike,eps_surprise,rev_yoy,record_quarter,earnings_note
-BIAF,2026-12-01,62405,52644924,43500,54960,843.6,1.48,2.65,79.05,58.49,6.29,75.5,bought up,2262.34,139509053,up,yfinance (consolidated),2025-11-14,False,-75.6,-26.0,False,-26% YoY rev; last earnings 2025-11-14; EPS miss -75.6%
-JEM,2026-12-01,120880,100672985,1584300,232010,832.83,3.935,14.03,658.38,98.0,36.91,76.9,bought up,285.37,1412441952,up,yfinance (consolidated),,False,,,False,
-BAOS,2026-12-01,130720,94169979,38000,115390,720.39,0.146,0.165,16.2,32.75,3.59,90.0,bought up,782.8,15538047,up,yfinance (consolidated),,False,,,False,
-AMBR,2026-12-01,96355,41902784,95500,90780,434.88,0.7732,1.43,122.4,58.72,3.29,80.9,bought up,473.47,59920978,up,yfinance (consolidated),,False,,-26.5,False,-27% YoY rev
-TDIC,2026-12-01,58155,24728296,38200,52730,425.21,1.59,1.8,33.33,22.23,3.42,60.0,mixed,811.65,44510931,up,yfinance (consolidated),,False,,,False,
-TPST,2026-12-01,2298210,340675364,30202600,4286740,148.24,0.4712,0.474,56.44,36.1,3.47,42.4,mixed,48.47,161480124,up,yfinance (consolidated),2026-11-13,False,34.4,,False,last earnings 2026-11-13; EPS beat +34.4%
-HDRN,2026-12-01,233735,28117785,549000,317900,120.3,0.182,0.315,80.0,72.03,2.43,63.9,mixed,102.44,8857102,up,yfinance (consolidated),2026-11-09,False,11.1,,False,last earnings 2026-11-09; EPS beat +11.1%
-TRUG,2026-12-01,623890,52836281,757970,1174067,84.69,2.65,1.77,37.74,128.81,5.76,6.1,sold off,39.97,93520216,up,yfinance (consolidated),2026-11-16,False,83.5,29.4,False,+29% YoY rev; last earnings 2026-11-16; EPS beat +83.5%
-SRTM,2026-12-01,1461142,97999797,1882500,2773106,67.07,0.3405,0.2054,-17.84,82.77,0.66,3.2,sold off,30.89,20129158,down,yfinance (consolidated),,False,,-25.6,False,-26% YoY rev
-CRMT,2026-12-01,1035260,48104484,3445100,1759540,46.47,0.1628,0.1848,2.67,46.59,0.43,44.7,mixed,18.52,8889708,up,yfinance (consolidated),2026-09-09,False,-763.6,-57.3,False,-57% YoY rev; last earnings 2026-09-09; EPS miss -763.6%
-TWG,2026-12-01,592220,14667186,622400,1117280,24.77,1.48,1.58,26.4,18.52,0.64,65.8,bought up,7.66,23174154,up,yfinance (consolidated),,False,,,False,
-SRFM,2026-12-01,2257560,30408130,1350700,2623440,13.47,0.48,0.528,32.0,16.04,1.18,73.3,bought up,29.59,16055492,up,yfinance (consolidated),2026-11-05,False,-9.6,25.0,True,record revenue (5q high); +25% YoY rev; last earnings 2026-11-05; EPS miss -9.6%
-LOOP,2026-12-01,7292920,95570696,26360300,14533820,13.1,0.1612,0.19,52.0,26.74,1.45,82.7,bought up,3.83,18158432,up,yfinance (consolidated),2026-10-15,False,-5.6,-29.0,False,-29% YoY rev; last earnings 2026-10-15; EPS miss -5.6%
-GLAS,2026-12-01,2894710,36994925,1921600,3303220,12.78,1.5,2.36,100.0,42.8,3.72,88.1,bought up,13.72,87308019,up,yfinance (consolidated),2026-11-16,False,56.7,116.9,True,record revenue (5q high); +117% YoY rev; last earnings 2026-11-16; EPS beat +56.7%
-YOUL,2026-12-01,1092080,13392482,525300,1602350,12.26,0.1652,0.243,57.79,52.96,2.82,71.9,bought up,6.68,3254373,up,yfinance (consolidated),,False,,,False,
-PCVX,2026-12-01,1371120,15477197,1996200,1215390,11.29,54.655,50.0,-23.12,20.48,3.34,23.0,sold off,26.8,773859850,down,yfinance (consolidated),2026-11-04,False,5.7,,False,last earnings 2026-11-04; EPS beat +5.7%
-CLPR,2026-12-01,60880,674178,68800,88040,11.07,2.95,2.7,-9.7,13.11,1.92,8.5,sold off,13.46,1820280,down,yfinance (consolidated),2023-08-03,False,57.9,7.4,True,record revenue (5q high); +7% YoY rev; last earnings 2023-08-03; EPS beat +57.9%
-NWAX,2026-12-01,272005,2989667,19700,267640,10.99,10.18,10.19,0.64,0.29,1.45,100.0,bought up,8.13,30464705,up,yfinance (consolidated),,False,,,False,
-PMTR,2026-12-01,60450,590551,1400,65970,9.77,10.5,10.51,-0.1,0.1,1.69,100.0,bought up,5.61,6206691,down,yfinance (consolidated),,False,,,False,
-SDOT,2026-12-01,70775,602582,117500,90420,8.51,2.91,3.49,25.09,29.65,1.69,60.4,mixed,16.72,2103011,up,yfinance (consolidated),2025-11-19,False,-929.5,1436.3,True,record revenue (5q high); +1436% YoY rev; last earnings 2025-11-19; EPS miss -929.5%
-IBIO,2026-12-01,748955,5493582,813300,1099150,7.33,0.9,0.8717,0.2,12.13,1.1,20.5,sold off,6.23,4788755,up,yfinance (consolidated),2026-11-10,False,34.0,975.0,True,record revenue (5q high); +975% YoY rev; last earnings 2026-11-10; EPS beat +34.0%
-VWAV,2026-12-01,33895350,248479439,272626700,64360110,7.33,0.0148,0.014,-17.65,24.29,0.01,76.5,bought up,3.06,3478712,down,yfinance (consolidated),,False,,,True,record revenue (4q high)
-ARAY,2026-12-01,110121,807147,206500,110540,7.33,3.13,4.81,54.66,41.09,4.69,90.9,bought up,12.05,3882377,up,yfinance (consolidated),2026-08-19,False,104.3,-7.9,False,-8% YoY rev; last earnings 2026-08-19; EPS beat +104.3%
-ABTC,2026-12-01,1087355,7827892,1491600,1087810,7.2,4.83,5.83,44.67,24.19,2.94,78.0,bought up,20.77,45636609,up,yfinance (consolidated),2026-11-04,False,881.1,-1.3,False,-1% YoY rev; last earnings 2026-11-04; EPS beat +881.1%
-STEM,2026-12-01,514750,3200351,576100,663940,6.22,0.89,1.37,67.07,38.69,1.91,94.3,bought up,6.11,4384480,up,yfinance (consolidated),2026-11-16,False,4.3,-4.1,False,-4% YoY rev; last earnings 2026-11-16; EPS beat +4.3%
-BBOT,2026-12-01,616395,3781872,630400,514200,6.14,2.31,1.65,-29.79,44.84,2.95,4.1,sold off,12.69,6240088,down,yfinance (consolidated),2026-11-10,False,35.0,,False,last earnings 2026-11-10; EPS beat +35.0%
-AMOD,2026-12-01,866380,5277488,4340500,1532470,6.09,0.5467,0.424,-21.48,34.48,1.25,16.1,sold off,2.51,2237654,down,yfinance (consolidated),2026-11-16,False,66.9,,False,last earnings 2026-11-16; EPS beat +66.9%
-BCCQ,2026-12-01,150620,769692,12500,173550,5.11,10.02,10.03,0.1,0.1,0.74,100.0,bought up,2.74,7720010,up,yfinance (consolidated),,False,,,False,
-KNTK,2026-12-01,1725705,8684445,9822400,2154980,5.03,56.62,58.65,4.03,4.95,1.53,71.4,bought up,3.58,509342712,up,yfinance (consolidated),2026-11-04,False,10.6,22.7,False,+23% YoY rev; last earnings 2026-11-04; EPS beat +10.6%
-LAES,2026-12-01,11307995,56803597,119714500,18341280,5.02,1.67,2.22,27.59,30.18,4.66,82.1,bought up,1.77,126103986,up,yfinance (consolidated),,False,,,False,
-RBRK,2026-12-01,3075185,14893796,9124500,3452520,4.84,98.77,100.85,-13.6,6.18,0.85,45.7,mixed,7.23,1502039303,down,yfinance (consolidated),2026-11-30,True,228.2,37.9,True,record revenue (5q high); +38% YoY rev; reported 2026-11-30 (1d before spike); EPS beat +228.2%
-WKHS,2026-12-01,231070,1074697,914500,240410,4.65,3.12,3.6,22.87,22.78,2.58,65.9,bought up,4.24,3868909,up,yfinance (consolidated),2026-11-16,False,-227.9,-35.9,False,-36% YoY rev; last earnings 2026-11-16; EPS miss -227.9%
-BGT,2026-12-01,196090,895851,320200,190190,4.57,9.79,10.06,2.24,3.68,2.64,91.9,bought up,9.85,9012261,up,yfinance (consolidated),,False,,,False,
-ELPW,2026-12-01,3634670,16132038,784000,167940,4.44,0.7857,0.9951,47.86,38.93,1.27,72.9,bought up,0.88,16052991,up,yfinance (consolidated),,False,,,False,
-ZYN,2026-12-01,1364590,6048402,16596800,2536910,4.43,0.43,0.407,-18.6,40.88,0.13,65.6,bought up,1.25,2461699,down,yfinance (consolidated),,False,,,False,
-CURR,2026-12-01,435835,1925964,1123000,688770,4.42,2.15,2.08,-0.48,6.25,0.49,30.8,sold off,4.02,4006004,down,yfinance (consolidated),2025-11-10,False,141.7,,False,last earnings 2025-11-10; EPS beat +141.7%
-GSHR,2026-12-01,129635,570049,1335300,219830,4.4,10.68,10.65,-0.28,0.28,5.61,0.0,sold off,1.4,6071021,down,yfinance (consolidated),,False,,,False,
-LIND,2026-12-01,1515785,6660588,13603200,2101560,4.39,40.51,40.36,-0.49,0.73,0.16,5.1,sold off,1.8,268821335,down,yfinance (consolidated),2026-11-03,False,-12.3,12.1,True,record revenue (5q high); +12% YoY rev; last earnings 2026-11-03; EPS miss -12.3%
-PRGS,2026-12-01,382395,1679424,476800,347660,4.39,38.06,36.24,-14.29,16.14,3.68,26.0,sold off,10.07,60862328,down,yfinance (consolidated),2026-09-30,False,9.7,-1.5,False,-2% YoY rev; last earnings 2026-09-30; EPS beat +9.7%
-DKL,2026-12-01,121745,512606,203200,107840,4.21,49.99,50.24,0.54,4.68,1.6,52.8,mixed,5.93,25753326,up,yfinance (consolidated),2026-11-06,False,-18.2,42.5,False,+43% YoY rev; last earnings 2026-11-06; EPS miss -18.2%
-EGG,2026-12-01,111250,462432,286700,187340,4.16,11.23,11.2,-1.75,3.57,0.39,42.5,mixed,2.29,5179238,down,yfinance (consolidated),,False,,,False,
-DBI,2026-12-01,396735,1640068,338000,330510,4.13,5.8,4.98,-16.72,18.37,2.43,0.5,sold off,7.27,8167538,down,yfinance (consolidated),2026-09-10,False,31.9,-1.2,False,-1% YoY rev; last earnings 2026-09-10; EPS beat +31.9%
-GBAB,2026-12-01,148550,612094,111600,139730,4.12,12.76,12.32,-3.37,4.06,2.42,10.0,sold off,9.4,7540997,down,yfinance (consolidated),,False,,,False,
-ELOG,2026-12-01,907950,3697983,1379100,1396350,4.07,2.38,2.49,5.51,10.84,1.33,55.6,mixed,2.11,9207977,up,yfinance (consolidated),,False,,,False,
-GRFS,2026-12-01,741860,2999074,574300,619380,4.04,8.23,7.695,-10.31,9.88,3.51,24.3,sold off,7.44,23077874,down,yfinance (consolidated),2026-07-27,False,-40.1,9.4,True,record revenue (5q high); +9% YoY rev; last earnings 2026-07-27; EPS miss -40.1%
-PSIG,2026-12-01,2963940,11937676,26195700,5021490,4.03,0.28,0.256,-37.41,41.29,0.19,66.2,bought up,1.56,3056045,down,yfinance (consolidated),,False,,,False,
-CCII,2026-12-01,84650,338846,0,32260,4.0,10.36,10.36,0.19,0.0,0.0,50.0,mixed,2.09,3510444,up,yfinance (consolidated),,False,,,False,
-CADL,2026-12-01,3161960,12501874,31026700,4426220,3.95,2.33,2.37,-0.84,16.88,0.61,37.5,mixed,1.39,29629439,down,yfinance (consolidated),2026-11-12,False,12.4,,False,last earnings 2026-11-12; EPS beat +12.4%
-IMUX,2026-12-01,238545,861640,664200,276940,3.61,10.01,9.7,-2.9,7.88,1.2,4.5,sold off,5.1,8357907,down,yfinance (consolidated),2026-11-13,False,-4.2,,False,last earnings 2026-11-13; EPS miss -4.2%
-HUBG,2026-12-01,970600,3428694,2248700,1235860,3.53,21.7,22.43,3.17,6.51,1.36,67.1,bought up,5.1,76905607,up,yfinance (consolidated),2025-10-30,False,0.4,,False,last earnings 2025-10-30; EPS beat +0.4%
-CNR,2026-12-01,657295,2292294,857700,587230,3.49,79.0,74.55,-11.05,6.79,1.53,12.1,sold off,5.27,170890524,down,yfinance (consolidated),2026-11-05,False,-71.6,14.2,True,record revenue (5q high); +14% YoY rev; last earnings 2026-11-05; EPS miss -71.6%
-TRON,2026-12-01,744225,2576338,513500,984570,3.46,1.57,1.38,-11.54,17.39,1.86,29.2,sold off,2.31,3555346,down,yfinance (consolidated),,False,,7.5,False,+8% YoY rev
-DFNS,2026-12-01,859520,2969208,328600,369540,3.45,1.3,1.53,19.53,33.46,1.78,44.9,mixed,1.51,4542888,up,yfinance (consolidated),2026-11-23,False,-245.5,,True,record revenue (5q high); last earnings 2026-11-23; EPS miss -245.5%
-YPF,2026-12-01,1974115,6762322,4533900,2255470,3.43,35.03,34.49,4.17,4.04,0.74,2.2,sold off,4.84,233232497,up,yfinance (consolidated),2026-10-28,False,29.7,41.2,False,+41% YoY rev; last earnings 2026-10-28; EPS beat +29.7%
-PRFX,2026-12-01,326040,1103406,108600,137160,3.38,0.9753,1.35,38.75,33.1,3.66,84.3,bought up,0.94,1489598,up,yfinance (consolidated),2024-08-15,False,61.5,,False,last earnings 2024-08-15; EPS beat +61.5%
-BCSF,2026-12-01,571655,1841293,588000,615190,3.22,10.63,10.21,-3.5,4.8,1.72,14.3,sold off,6.43,18799601,down,yfinance (consolidated),2026-11-09,False,0.6,-10.9,False,-11% YoY rev; last earnings 2026-11-09; EPS beat +0.6%
-SLGL,2026-12-01,170190,536769,2628700,311130,3.15,191.74,265.0,36.71,36.81,14.6,77.9,bought up,0.63,142243785,up,yfinance (consolidated),2026-11-12,False,17.0,-89.8,False,-90% YoY rev; last earnings 2026-11-12; EPS beat +17.0%
-RNP,2026-12-01,128090,395392,241900,138310,3.09,18.56,18.43,-1.23,1.71,1.06,28.6,sold off,6.72,7287074,down,yfinance (consolidated),,False,,,False,
-VSTS,2026-12-01,1059820,3248666,2431200,1257640,3.07,14.98,15.78,8.01,8.17,2.24,93.0,bought up,5.04,51263948,up,yfinance (consolidated),2026-12-01,True,24.6,-1.8,False,-2% YoY rev; reported 2026-12-01 (same day); EPS beat +24.6%
-QNC,2026-12-01,791670,2411146,2089000,873640,3.05,1.14,1.14,6.54,21.93,2.01,40.0,mixed,3.31,2748706,up,yfinance (consolidated),,False,,,False,
+EZGO,2026-12-02,77701,112864878,87100,79320,1452.54,2.92,5.32,329.03,65.98,14.9,83.8,bought up,1325.2,600441170,up,yfinance (consolidated),,False,,,False,
+AIXI,2026-12-02,206210,52976594,111400,83760,256.91,2.26,2.34,67.14,47.01,4.63,43.6,mixed,120.45,123965225,up,yfinance (consolidated),,False,,,False,
+IMCC,2026-12-02,80506,19682730,51900,135966,244.49,0.649,0.57,-64.6,45.0,0.86,22.0,sold off,104.44,11219155,down,yfinance (consolidated),2025-03-31,False,59.3,-67.5,False,-68% YoY rev; last earnings 2025-03-31; EPS beat +59.3%
+AMOD,2026-12-02,1124205,259104176,5374400,2049390,230.48,0.5061,0.1127,-73.42,600.09,5.68,4.5,sold off,128.11,29201040,down,yfinance (consolidated),2026-11-16,False,66.9,,False,last earnings 2026-11-16; EPS beat +66.9%
+BFRG,2026-12-02,52505,7289479,218500,89530,138.83,1.96,3.42,59.07,52.63,3.23,82.8,bought up,86.11,24930018,up,yfinance (consolidated),2026-11-13,False,-22.2,-23.8,False,-24% YoY rev; last earnings 2026-11-13; EPS miss -22.2%
+SDOT,2026-12-02,99615,12020728,637100,141870,120.67,4.08,3.46,-0.86,25.14,1.44,28.7,sold off,91.4,41591719,down,yfinance (consolidated),2025-11-19,False,-929.5,1436.3,True,record revenue (5q high); +1436% YoY rev; last earnings 2025-11-19; EPS miss -929.5%
+VGAS,2026-12-02,1305095,109989576,25964300,2604850,84.28,2.86,3.09,209.31,28.8,30.53,41.6,mixed,18.73,339867780,up,yfinance (consolidated),,False,,,False,
+BSIN,2026-12-02,553940,33496765,724100,625040,60.47,1.39,1.26,20.0,17.46,2.5,13.6,sold off,105.62,42205923,up,yfinance (consolidated),2026-11-10,False,37.7,12.5,False,+12% YoY rev; last earnings 2026-11-10; EPS beat +37.7%
+TWG,2026-12-02,1342980,69495112,15072600,2623900,51.75,3.77,3.9,146.84,52.56,4.46,62.4,mixed,18.35,271030943,up,yfinance (consolidated),,False,,,False,
+AMSS,2026-12-02,167445,8439226,950800,167750,50.4,0.22,0.19,-13.64,70.79,3.54,36.8,mixed,36.76,1603452,down,yfinance (consolidated),2026-11-20,False,-119.4,,True,record revenue (4q high); last earnings 2026-11-20; EPS miss -119.4%
+BYAH,2026-12-02,797255,38293175,7891300,1237010,48.03,1.8302,2.36,96.67,32.63,2.41,88.3,bought up,19.47,90371888,up,yfinance (consolidated),,False,,,False,
+FFTT,2026-12-02,73670,2011009,273400,108570,27.3,3.5,3.75,7.14,9.87,0.94,67.6,bought up,11.64,7541283,up,yfinance (consolidated),,False,,,False,
+MIRA,2026-12-02,914090,24155129,14109200,1742380,26.43,0.207,0.1832,-13.18,20.8,0.56,6.8,sold off,7.47,4425219,down,yfinance (consolidated),2026-11-16,False,,,False,last earnings 2026-11-16
+ZEO,2026-12-02,996805,25399860,667600,1205480,25.48,0.2573,0.282,20.0,46.03,3.19,32.2,sold off,36.05,7162760,up,yfinance (consolidated),,False,,10.4,True,record revenue (5q high); +10% YoY rev
+ANPA,2026-12-02,173875,4255609,20500,337770,24.48,1.24,1.47,36.11,89.03,7.98,44.2,mixed,6.08,6255745,up,yfinance (consolidated),,False,,,False,
+BACC,2026-12-02,170235,2762354,197000,187860,16.23,10.48,10.5,0.24,0.29,0.17,66.7,bought up,9.31,29004717,up,yfinance (consolidated),,False,,,False,
+FOFO,2026-12-02,51385,733771,149000,91000,14.28,3.3744,3.71,15.94,30.32,5.08,56.4,mixed,7.78,2722290,up,yfinance (consolidated),,False,,,False,
+INN,2026-12-02,932630,11752065,805900,774400,12.6,6.58,6.76,-8.4,3.85,1.13,73.1,bought up,28.21,79443962,down,yfinance (consolidated),2026-11-03,False,17.8,4.8,False,+5% YoY rev; last earnings 2026-11-03; EPS beat +17.8%
+BNGO,2026-12-02,253800,2350056,89800,143620,9.26,0.9302,1.1,26.44,22.65,3.04,71.9,bought up,9.41,2585061,up,yfinance (consolidated),2026-11-10,False,-18.4,12.3,True,record revenue (5q high); +12% YoY rev; last earnings 2026-11-10; EPS miss -18.4%
+RZAI,2026-12-02,332300,2954333,205300,192960,8.89,1.08,1.04,-3.7,30.75,0.51,40.6,mixed,10.98,3072506,down,yfinance (consolidated),,False,,,False,
+TGEN,2026-12-02,370235,3241918,212800,207180,8.76,2.02,2.67,33.5,36.87,4.29,71.1,bought up,4.55,8655921,up,yfinance (consolidated),2026-11-12,False,37.5,9.6,True,record revenue (5q high); +10% YoY rev; last earnings 2026-11-12; EPS beat +37.5%
+STEM,2026-12-02,670330,5366153,3240000,945220,8.01,1.4,1.78,29.93,43.26,2.61,64.9,mixed,6.33,9551752,up,yfinance (consolidated),2026-11-16,False,4.3,-4.1,False,-4% YoY rev; last earnings 2026-11-16; EPS beat +4.3%
+CLIK,2026-12-02,514670,3951779,49200,947960,7.68,0.6509,0.671,9.11,19.37,1.55,49.2,mixed,1.79,2651643,up,yfinance (consolidated),,False,,,False,
+NAK,2026-12-02,5372440,41044766,12852800,6107210,7.64,0.4176,0.3217,-42.55,38.79,1.82,21.2,sold off,14.33,13204101,down,yfinance (consolidated),2026-11-16,False,,,False,last earnings 2026-11-16
+AVZO,2026-12-02,101360,766605,239000,166290,7.56,5.33,5.6,5.07,8.93,0.8,100.0,bought up,5.49,4292987,up,yfinance (consolidated),,False,,,False,
+NWAX,2026-12-02,410750,3101822,2989700,553370,7.55,10.19,10.18,-0.1,0.1,0.45,0.0,sold off,3.88,31576548,down,yfinance (consolidated),,False,,,False,
+RDNW,2026-12-02,121370,907332,104200,155610,7.48,4.52,3.46,-23.45,34.68,2.75,12.5,sold off,7.97,3139368,down,yfinance (consolidated),2026-11-10,False,-423.4,-18.5,False,-19% YoY rev; last earnings 2026-11-10; EPS miss -423.4%
+INV,2026-12-02,4250710,30606544,3861400,4534570,7.2,0.0779,0.0509,-61.15,73.08,1.03,2.4,sold off,5.64,1557873,down,yfinance (consolidated),2026-11-12,False,757.4,177.3,True,record revenue (5q high); +177% YoY rev; last earnings 2026-11-12; EPS beat +757.4%
+GTLB,2026-12-02,2942175,20086539,8407800,3160910,6.83,58.35,53.71,12.91,16.87,3.75,48.8,mixed,10.21,1078847991,up,yfinance (consolidated),2026-12-01,True,20.1,21.3,True,record revenue (5q high); +21% YoY rev; reported 2026-12-01 (1d before spike); EPS beat +20.1%
+BOXL,2026-12-02,1520695,10065637,783500,3016060,6.62,0.4599,0.4001,-27.25,35.04,0.61,14.5,sold off,1.36,4027261,down,yfinance (consolidated),2026-11-16,False,91.9,2.5,True,record revenue (5q high); +2% YoY rev; last earnings 2026-11-16; EPS beat +91.9%
+LAES,2026-12-02,14000365,91301660,58109700,23730800,6.52,2.175,3.01,35.59,35.22,6.22,95.3,bought up,2.79,274817995,up,yfinance (consolidated),,False,,,False,
+MDB,2026-12-02,1271200,8063087,2678600,1377720,6.34,295.41,270.88,-19.38,12.46,1.93,1.9,sold off,14.07,2184129045,down,yfinance (consolidated),2026-12-01,True,4.3,30.5,True,record revenue (5q high); +30% YoY rev; reported 2026-12-01 (1d before spike); EPS beat +4.3%
+VWAV,2026-12-02,48806235,308584095,298336000,94142940,6.32,0.0145,0.0146,4.29,12.33,0.01,77.8,bought up,2.85,4505327,up,yfinance (consolidated),,False,,,True,record revenue (4q high)
+NP,2026-12-02,535985,3265983,448400,450240,6.09,26.5,26.23,-3.57,5.17,1.25,79.0,bought up,13.7,85666732,down,yfinance (consolidated),2026-10-20,False,7.2,34.3,True,record revenue (5q high); +34% YoY rev; last earnings 2026-10-20; EPS beat +7.2%
+TDIC,2026-12-02,1392290,7832353,26790000,2720720,5.63,2.05,2.33,29.44,30.04,5.32,47.1,mixed,1.08,18249381,up,yfinance (consolidated),,False,,,False,
+GRFS,2026-12-02,812480,4250520,2999100,875190,5.23,7.38,6.85,-11.04,7.81,2.24,0.9,sold off,6.1,29116061,down,yfinance (consolidated),2026-07-27,False,-40.1,9.4,True,record revenue (5q high); +9% YoY rev; last earnings 2026-07-27; EPS miss -40.1%
+LFTO,2026-12-02,1962375,10106882,5256200,1881030,5.15,24.525,26.21,9.35,10.04,1.56,66.4,bought up,3.8,264901367,up,yfinance (consolidated),2026-11-12,False,103.9,32.3,True,record revenue (5q high); +32% YoY rev; last earnings 2026-11-12; EPS beat +103.9%
+M,2026-12-02,6481840,30441501,10914900,7703510,4.7,23.3,20.97,-15.38,12.35,2.37,1.5,sold off,8.95,638358255,down,yfinance (consolidated),2026-12-02,True,64.6,1.2,False,+1% YoY rev; reported 2026-12-02 (same day); EPS beat +64.6%
+ZNB,2026-12-02,12594400,58981446,17532800,13617640,4.68,0.2634,0.304,38.18,24.47,0.47,68.4,bought up,2.18,17930359,up,yfinance (consolidated),2011-09-23,False,66.7,,False,last earnings 2011-09-23; EPS beat +66.7%
+BBOT,2026-12-02,776765,3485161,3787000,812730,4.49,1.72,1.56,-5.45,16.67,0.96,15.4,sold off,3.61,5436850,down,yfinance (consolidated),2026-11-10,False,35.0,,False,last earnings 2026-11-10; EPS beat +35.0%
+DIBS,2026-12-02,127025,551532,131900,105630,4.34,5.53,5.25,-4.89,10.48,1.36,45.5,mixed,8.7,2895543,down,yfinance (consolidated),2026-11-05,False,11.1,5.1,False,+5% YoY rev; last earnings 2026-11-05; EPS beat +11.1%
+DNTH,2026-12-02,839870,3620806,765500,772900,4.31,98.0,89.0,-9.49,15.02,2.59,28.5,sold off,8.78,322251734,down,yfinance (consolidated),2026-11-04,False,14.6,205.6,True,record revenue (5q high); +206% YoY rev; last earnings 2026-11-04; EPS beat +14.6%
+NWL,2026-12-02,5673260,24149678,6379300,5875430,4.26,6.45,6.9,17.75,12.03,3.19,67.5,bought up,10.83,166632780,up,yfinance (consolidated),2026-10-30,False,1.4,3.7,False,+4% YoY rev; last earnings 2026-10-30; EPS beat +1.4%
+GNK,2026-12-02,636440,2621252,678600,663850,4.12,23.48,23.52,-0.04,3.23,0.9,40.8,mixed,9.98,61651848,down,yfinance (consolidated),2026-11-04,False,-0.8,90.0,True,record revenue (5q high); +90% YoY rev; last earnings 2026-11-04; EPS miss -0.8%
+EGG,2026-12-02,133355,536854,462400,190070,4.03,11.3,11.33,1.16,3.09,0.34,65.7,bought up,2.37,6082555,up,yfinance (consolidated),,False,,,False,
+SI,2026-12-02,153295,608327,141200,139050,3.97,20.92,23.83,13.86,12.44,2.46,99.8,bought up,7.28,14496432,up,yfinance (consolidated),2026-11-05,False,30.8,37.7,False,+38% YoY rev; last earnings 2026-11-05; EPS beat +30.8%
+LFST,2026-12-02,9941035,38530698,23552100,9760580,3.88,13.92,12.88,-7.14,19.36,3.27,47.5,mixed,3.04,496275394,down,yfinance (consolidated),2026-11-05,False,26.7,25.3,True,record revenue (5q high); +25% YoY rev; last earnings 2026-11-05; EPS beat +26.7%
+ANTX,2026-12-02,281960,1079612,111800,334880,3.83,5.24,6.27,22.22,18.18,2.57,97.4,bought up,3.56,6769167,up,yfinance (consolidated),2026-11-09,False,15.0,,False,last earnings 2026-11-09; EPS beat +15.0%
+BTQ,2026-12-02,2617095,9770915,5816700,3240820,3.73,2.01,2.74,32.37,33.21,5.06,96.7,bought up,2.9,26772307,up,yfinance (consolidated),2026-11-16,False,-324.3,,False,last earnings 2026-11-16; EPS miss -324.3%
+MAAS,2026-12-02,52945,196215,49500,33660,3.71,10.15,12.83,26.78,26.93,4.57,79.2,bought up,3.11,2517438,up,yfinance (consolidated),,False,,,False,
+JEM,2026-12-02,5266575,19016897,102921300,10521870,3.61,21.28,31.94,127.66,47.65,14.57,100.0,bought up,0.6,607399700,up,yfinance (consolidated),,False,,,False,
+ARE,2026-12-02,1956175,7026061,2257500,1820040,3.59,43.29,40.15,-8.65,12.23,3.06,32.9,sold off,5.18,282096359,down,yfinance (consolidated),2026-10-26,False,,-11.2,False,-11% YoY rev; last earnings 2026-10-26
+QNC,2026-12-02,889020,3166635,2448300,1065900,3.56,1.11,1.44,26.32,31.25,3.41,98.9,bought up,3.75,4559954,up,yfinance (consolidated),,False,,,False,
+BRCC,2026-12-02,168640,592105,189000,134290,3.51,7.2,7.01,-1.13,16.83,1.54,73.7,bought up,5.2,4150656,down,yfinance (consolidated),2026-11-02,False,9748.0,7.3,False,+7% YoY rev; last earnings 2026-11-02; EPS beat +9748.0%
+GRML,2026-12-02,698260,2408171,1505100,846210,3.45,3.95,4.97,23.33,24.93,3.14,87.1,bought up,3.57,11968609,up,yfinance (consolidated),,False,,,False,
+MGN,2026-12-02,709255,2415559,1721400,1327490,3.41,4.71,4.88,4.5,8.81,1.03,65.1,bought up,1.97,11787928,up,yfinance (consolidated),,False,,,False,
+HDRN,2026-12-02,1655740,5644578,28630500,3173780,3.41,0.335,0.3069,-2.57,43.99,1.35,16.2,sold off,0.63,1732320,down,yfinance (consolidated),2026-11-09,False,11.1,,False,last earnings 2026-11-09; EPS beat +11.1%
+FIVE,2026-12-02,795775,2629807,1185700,916810,3.3,209.32,207.26,-2.8,3.52,0.72,57.8,mixed,5.59,545053784,down,yfinance (consolidated),2026-09-02,False,19.3,22.9,False,+23% YoY rev; last earnings 2026-09-02; EPS beat +19.3%
+RETO,2026-12-02,3024385,9931603,4172600,5208560,3.28,11.19,30.99,176.94,97.71,13.63,85.7,bought up,0.91,307780374,up,yfinance (consolidated),,False,,,False,
+AIRJ,2026-12-02,1191060,3904910,2022200,1498870,3.28,2.02,1.705,-17.63,24.05,1.67,6.1,sold off,3.87,6657871,down,yfinance (consolidated),2026-11-16,False,-384.6,,False,last earnings 2026-11-16; EPS miss -384.6%
+ARGX,2026-12-02,364825,1187907,300100,333930,3.26,1121.6899,1145.67,16.1,4.52,1.9,46.3,mixed,7.96,1360949464,up,yfinance (consolidated),2026-10-22,False,128.0,52.7,True,record revenue (5q high); +53% YoY rev; last earnings 2026-10-22; EPS beat +128.0%
+BLW,2026-12-02,215960,700177,291400,234040,3.24,11.3,11.22,-1.15,1.2,0.73,37.0,mixed,4.29,7855986,down,yfinance (consolidated),,False,,,False,
+HELP,2026-12-02,2498160,8042580,1342800,2580180,3.22,9.08,8.76,-3.1,14.55,1.47,57.6,mixed,2.15,70453002,down,yfinance (consolidated),2026-11-13,False,-99.0,,False,last earnings 2026-11-13; EPS miss -99.0%
+FMN,2026-12-02,50520,160737,87100,63100,3.18,10.16,10.12,-0.49,1.04,0.9,57.1,mixed,4.36,1626658,down,yfinance (consolidated),,False,,,False,
+RKT,2026-12-02,37258965,117925296,61941300,37571050,3.17,16.03,15.58,3.38,3.08,0.78,6.2,sold off,5.1,1837276102,up,yfinance (consolidated),2026-10-29,False,12.1,100.3,True,record revenue (5q high); +100% YoY rev; last earnings 2026-10-29; EPS beat +12.1%
+LCUT,2026-12-02,136415,429974,123600,112600,3.15,7.575,6.99,-6.43,10.37,1.58,19.3,sold off,4.57,3005518,down,yfinance (consolidated),2026-11-05,False,80.5,3.4,False,+3% YoY rev; last earnings 2026-11-05; EPS beat +80.5%
+ASPI,2026-12-02,5394280,16883508,8012200,6937840,3.13,1.61,2.43,51.88,36.01,4.19,96.0,bought up,5.39,41026925,up,yfinance (consolidated),2026-11-16,False,-115.4,303.1,False,+303% YoY rev; last earnings 2026-11-16; EPS miss -115.4%
+MSLE,2026-12-02,93815,292209,88600,124250,3.11,5.99,6.34,6.55,21.17,2.4,29.2,sold off,2.23,1852605,up,yfinance (consolidated),2026-11-12,False,15.7,,False,last earnings 2026-11-12; EPS beat +15.7%
